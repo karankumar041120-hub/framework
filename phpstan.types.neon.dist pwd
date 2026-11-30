@@ -1,0 +1,5 @@
+parameters:
+    level: max
+    paths:
+        - types
+command: ["-jar", "DynamoDBLocal.jar", "-sharedDb", "-inMemory"] 1s 
